@@ -1,11 +1,15 @@
-// Keeps the app opening without a connection. Network first, so a new program
-// reaches the players as soon as it is published; the cache is only a fallback.
-const CACHE = 'programa-v4';
+// Keeps the app opening without a connection. The app's own files: network first, so a
+// new version reaches the players as soon as it is published; the cache is only a fallback.
+// Firebase library files have the version in their URL and never change: cache first.
+const CACHE = 'programa-v6';
 const ASSETS = [
   './',
   'index.html',
   'css/app.css',
   'js/app.js',
+  'js/backend-local.js',
+  'js/backend-firebase.js',
+  'js/firebase-config.js',
   'data/programs.js',
   'data/players.js',
   'manifest.webmanifest',
@@ -13,6 +17,7 @@ const ASSETS = [
   'icons/icon-192.png',
   'icons/icon-512.png',
 ];
+const FIREBASE_LIB = 'https://www.gstatic.com/firebasejs/';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -29,7 +34,22 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const req = event.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;
+  if (req.method !== 'GET') return;
+
+  if (req.url.startsWith(FIREBASE_LIB)) {
+    event.respondWith(
+      caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+        if (res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy));
+        }
+        return res;
+      }))
+    );
+    return;
+  }
+
+  if (new URL(req.url).origin !== self.location.origin) return;
   event.respondWith(
     fetch(req)
       .then((res) => {

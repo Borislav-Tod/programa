@@ -1,11 +1,13 @@
-// Играчите, които могат да влизат в приложението.
-//   user     – потребителско име за вход (без значение главни/малки букви)
+// Играчите в приложението.
+//   user     – потребителско име за вход: малки латински букви, цифри, точка или тире
 //   name     – име, което се показва
 //   position – пост: middle, libero, outside, opposite или setter (виж data/programs.js)
-//   pin      – отпечатък на ПИН кода (не самият ПИН)
 //
-// Нов играч: отвори tools/pin.html, попълни данните и копирай готовия ред тук.
+// ПИН кодът не се пише тук. За всеки играч се прави акаунт във Firebase
+// (Authentication → Users → Add user) с имейл <user>@programa.app и парола = ПИН (поне 6 цифри).
+// Помощна страница: tools/player.html.
 
 window.PLAYERS = [
-  { user: 'borislav', name: 'Bobi', position: 'middle', pin: '4713c3cf0fab261fa9f15843d3a5284ba3f28af57128d81376c62dccf7437a66' },
+  { user: 'borislav', name: 'Bobi', position: 'middle' },
+  { user: 'halka', name: 'Халка', position: 'libero' },
 ];

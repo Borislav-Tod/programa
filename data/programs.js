@@ -537,35 +537,163 @@ window.PROGRAMS.middle ={
              ]
 };
 
-// Либеро – ПРИМЕРНА, ще бъде заменена с истинската.
+// Либеро – преписана от снимките на програмата (1.jpg–4.jpg).
+// Колоната с описанията (Cue / Notes) не се вижда на снимките, затова note е празно.
 window.PROGRAMS.libero = {
-  sample: true,
-  title: 'Либеро – примерна програма',
+  title: 'Либеро – 4 дни седмично',
   info: [],
   days: [
     {
       title: 'Ден 1',
-      focus: 'Подвижност и посрещане',
-      warmup: 'Леко бягане 5 мин, странично придвижване 4 × 20 сек',
+      focus: 'LOWER STRENGTH + CORE',
+      warmup: '',
       parts: [
+        {
+          title: 'ISOMETRICS',
+          items: [
+            { name: 'Dumbbell Split Squat ISO Hold', sets: '2 x 35 sec/leg', rpe: '6', rest: '45 s', note: '' },
+            { name: 'Isometric Calf Hold (barbell or smith, heels high)', sets: '2 x 35 sec', rpe: '6-7', rest: '45 s', note: '' },
+          ],
+        },
         {
           title: 'STRENGTH',
           items: [
-            { name: 'Напад с ротация', group: 'legs', sets: '3 x 10/крак', rpe: '7', rest: '60 s', note: 'Примерно упражнение' },
-            { name: 'Клек с тежест', group: 'legs', sets: '4 x 8', rpe: '7-8', rest: '90 s', note: 'Примерно упражнение' },
+            { name: 'Back Squat', sets: '4 x 5-6', rpe: '7-8', rest: '2-3 min', note: '' },
+            { name: 'Nordic Curl (odd weeks) / Seated Leg Curl, 3-4 s lowering (even weeks)', sets: 'Nordic: 2 x 3-6 | Leg Curl: 3 x 8-10', rpe: '7-8', rest: '90 s', note: '' },
+            { name: 'Single Leg RDL', sets: '3 x 8/leg', rpe: '7-8', rest: '90 s', note: '' },
+            { name: 'Barbell Hip Thrust', sets: '3 x 8-10', rpe: '7-8', rest: '90 s', note: '' },
+          ],
+        },
+        {
+          title: 'ACCESSORY',
+          items: [
+            { name: 'Standing Single-Leg Calf Raise (3 s down, 1 s pause at bottom)', sets: '3 x 12-15/leg', rpe: '8-9', rest: '60 s', note: '' },
+          ],
+        },
+        {
+          title: 'CORE',
+          items: [
+            { name: 'Palloff Press', sets: '3 x 8/side', rpe: '7', rest: '60 s', note: '' },
+            { name: 'Hanging Leg Raise', sets: '3 x 10-12', rpe: '7', rest: '60 s', note: '' },
           ],
         },
       ],
     },
     {
       title: 'Ден 2',
-      focus: 'Реакция и издръжливост',
-      warmup: 'Леко бягане 5 мин',
+      focus: 'UPPER STRENGTH + SHOULDER HEALTH',
+      warmup: 'WARM-UP (8 min): band pull-aparts, scap push-ups, arm circles, band external rotations, 1-2 light ramp sets',
       parts: [
+        {
+          title: 'ISOMETRICS',
+          items: [
+            { name: 'Push-Up ISO Hold (mid-range, chest ~5 cm off floor)', sets: '2 x 30 sec', rpe: '6-7', rest: '45 s', note: '' },
+            { name: 'Y-T-W Hold with Dumbbells (light)', sets: '2 x 30 sec', rpe: '6-7', rest: '45 s', note: '' },
+          ],
+        },
+        {
+          title: 'POWER',
+          items: [
+            { name: 'Medicine Ball Slam', sets: '3 x 8', rpe: '6', rest: '60 s', note: '' },
+          ],
+        },
+        {
+          title: 'STRENGTH',
+          items: [
+            { name: 'Weighted Pull-Ups (or lat pulldown machine)', sets: '4 x 5-6', rpe: '7-8', rest: '2 min', note: '' },
+            { name: 'Dumbbell Bench Press', sets: '4 x 6-8', rpe: '7-8', rest: '2 min', note: '' },
+          ],
+        },
+        {
+          title: 'ACCESSORY',
+          items: [
+            { name: 'Dumbbell Shoulder Press (neutral grip, seated)', sets: '3 x 8', rpe: '7', rest: '90 s', note: '' },
+            { name: 'Face Pull or Rear-Delt Cable Fly + Overhead Tricep Extension (3x10-12)', sets: '3 x 12-15', rpe: '7', rest: '60 s', note: '' },
+          ],
+        },
         {
           title: 'CORE',
           items: [
-            { name: 'Планк със смяна на ръце', group: 'core', sets: '3 x 40 сек', rpe: '7', rest: '45 s', note: 'Примерно упражнение' },
+            { name: 'Dead Bug (slow, with exhale at the bottom)', sets: '3 x 8/side', rpe: '6-7', rest: '45 s', note: '' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'Ден 3',
+      focus: 'LOWER POWER + POSTERIOR CHAIN',
+      warmup: 'WARM-UP (10 min): foam roll, hip + ankle mobility, glute bridges, pogo hops, 2 sub-max box jumps',
+      parts: [
+        {
+          title: 'ISOMETRICS',
+          items: [
+            { name: 'Isometric Single Weighted Wall Sit (thighs parallel)', sets: '2 x 30 sec/leg', rpe: '6-7', rest: '45 s', note: '' },
+            { name: 'Bulgarian Split Squat ISO Hold', sets: '2 x 30 sec/leg', rpe: '6-7', rest: '45 s', note: '' },
+          ],
+        },
+        {
+          title: 'POWER (do these FRESH, before the heavy lifts)',
+          items: [
+            { name: 'Box Jumps (step down, don\'t jump down)', sets: '4 x 4', rpe: '6-7', rest: '90 s', note: '' },
+            { name: 'Lateral Bounds (stick each landing 1 s)', sets: '3 x 6/side', rpe: '6-7', rest: '75 s', note: '' },
+            { name: 'Lateral Plate Jumps: 2 plates on each side, floor in the middle. Center - right - center - left - center = 1 rep', sets: '3 x 3-4 reps', rpe: '6-7', rest: '90-120 s', note: '' },
+          ],
+        },
+        {
+          title: 'STRENGTH',
+          items: [
+            { name: 'Bulgarian Split Squat', sets: '3 x 8/leg', rpe: '7-8', rest: '90 s', note: '' },
+            { name: 'Trap Bar Deadlift', sets: '4 x 4-5', rpe: '7-8', rest: '2-3 min', note: '' },
+          ],
+        },
+        {
+          title: 'ACCESSORY',
+          items: [
+            { name: 'Back Extension (45 degree)', sets: '2 x 10', rpe: '7', rest: '60 s', note: '' },
+          ],
+        },
+        {
+          title: 'CORE',
+          items: [
+            { name: 'Copenhagen Plank', sets: '3 x 20-30 sec/side', rpe: '7', rest: '45 s', note: '' },
+            { name: 'Ab Wheel Rollout (or stability ball rollout)', sets: '3 x 6-8', rpe: '7-8', rest: '60 s', note: '' },
+          ],
+        },
+      ],
+    },
+    {
+      title: 'Ден 4',
+      focus: 'UPPER HYPERTROPHY + TRUNK (light legs)',
+      warmup: 'WARM-UP (8 min): band pull-aparts, scap push-ups, hip mobility, 1-2 light ramp sets',
+      parts: [
+        {
+          title: 'ISOMETRICS',
+          items: [
+            { name: 'Back Extension ISO Hold (parallel to floor)', sets: '2 x 35 sec', rpe: '6-7', rest: '45 s', note: '' },
+            { name: 'Barbell Split Squat ISO Hold', sets: '2 x 35 sec/leg', rpe: '6', rest: '45 s', note: '' },
+          ],
+        },
+        {
+          title: 'STRENGTH / VOLUME',
+          items: [
+            { name: 'Скокове от клек с лост', sets: '3 x 8-10', rpe: '7', rest: '90 s', note: '' },
+            { name: 'Incline Dumbbell Press', sets: '4 x 8-10', rpe: '7-8', rest: '90 s', note: '' },
+            { name: 'Dumbbell Row (chest-supported or single arm)', sets: '4 x 8-10', rpe: '7-8', rest: '90 s', note: '' },
+          ],
+        },
+        {
+          title: 'ACCESSORY',
+          items: [
+            { name: 'Cable Lateral Raise', sets: '3 x 12-15', rpe: '8-9', rest: '60 s', note: '' },
+            { name: 'Overhead Tricep Extension', sets: '3 x 10-12', rpe: '8-9', rest: '60 s', note: '' },
+            { name: 'Face-Away Bayesian Cable Curl (or Preacher Curl)', sets: '3 x 10-12', rpe: '8-9', rest: '60 s', note: '' },
+          ],
+        },
+        {
+          title: 'CORE',
+          items: [
+            { name: 'Weighted Band Palloff Press', sets: '3 x 5-8/side', rpe: '7-8', rest: '60 s', note: '' },
+            { name: 'Russian twists, on every 5 do 5 crunches with head downwards', sets: '2 x 20', rpe: '7', rest: '60 s', note: '' },
           ],
         },
       ],
